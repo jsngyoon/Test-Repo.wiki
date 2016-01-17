@@ -7,7 +7,7 @@
     * [구구단](https://www.acmicpc.net/problem/2739) 
 2. 1일차
     * [세 수](https://www.acmicpc.net/problem/10817) 
-    * [시험 성적](https://www.acmicpc.net/problem/9428) 
+    * [시험 성적](https://www.acmicpc.net/problem/9498) 
     * [X보다 작은 수](https://www.acmicpc.net/problem/10871) 
     * [10부제](https://www.acmicpc.net/problem/10797) 
     * [별찍기-6](https://www.acmicpc.net/problem/2443) 
