@@ -1,5 +1,5 @@
 1. 입출력연습  
-    * [Hello World](https://www.acmicpc.net/problem/2557리) 
+    * [Hello World](https://www.acmicpc.net/problem/2557) 
     * [사칙연산](https://www.acmicpc.net/problem/10869) 
     * [숫자의 합](https://www.acmicpc.net/problem/11720) 
     * [그대로 출력하기](https://www.acmicpc.net/problem/11719) 
