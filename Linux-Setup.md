@@ -20,10 +20,9 @@ Acquire::ftp::proxy "http://10.112.1.184:8080/";
 Acquire::https::proxy "http://10.112.1.184:8080/";
   
     3) 인증서 설치(http://165.213.118.100/의 Download 페이지에서 받기 가능)
-    * .crt 파일을 /usr/share/ca-certificates/로 복사  
-    * sudo dpkg-reconfigure ca-certificates에서 .crt 파일 선택  
-    * sudo update-ca-certificates 실행  
-    * ==> /etc/ssl/certs/ca-certificates.crt에 추가됨    
+    - .crt 파일을 /usr/share/ca-certificates/로 복사  
+    - sudo dpkg-reconfigure ca-certificates에서 .crt 파일 선택  
+    - sudo update-ca-certificates 실행 ==> /etc/ssl/certs/ca-certificates.crt에 추가됨    
 
     4) FireFox Preferences > Advanced > Connection > Settings > Automatic proxy configuration URL: http://sRnD.sec.samsung.net:8080/samsungsel.pac  
 ==> 안되서 수동 proxy설정 함(IP 주소만 입력)  
@@ -31,42 +30,43 @@ Acquire::https::proxy "http://10.112.1.184:8080/";
 3. Synergy 설치  
 
 4. Samba 설치  
-- sudo apt-get install samba smbfs  
-- sudo smbpasswd -a userID  
-- /etc/samba/smb.conf에 추가  
+    - sudo apt-get install samba smbfs  
+    - sudo smbpasswd -a userID  
+    - /etc/samba/smb.conf에 추가  
 [userID]  
 comment = samba dir  
 path = /home/userID  
 valid users = userID  
 public = yes  
 writable = yes  
-- sudo service smbd restart  
+
+    - sudo service smbd restart  
 
 5. nabi 설치  
-- 설치 후 Settings > Input을 nabi로 변경  
+    - 설치 후 Settings > Input을 nabi로 변경  
 
 6. Chrome 설치  
-- 설치 후 인증서 등록  
+    - 설치 후 인증서 등록  
 
 7. 비디오 드라이버 설치 후 모니터 설정  
 
 8. Tizen 개발 환경 설치  
-<git>  
-git config --global user.name "John Doe"  
-git config --global user.email "xxx@yyy.zzz"  
-git config --global http.proxy http://10.112.1.184:8080  
-git config --global https.proxy http://10.112.1.184:8080  
-git config --system http.sslcainfo /etc/ssl/certs/ca-certificates.crt  
+    1) git  
+    - git config --global user.name "John Doe"  
+    - git config --global user.email "xxx@yyy.zzz"  
+    - git config --global http.proxy http://10.112.1.184:8080  
+    - git config --global https.proxy http://10.112.1.184:8080  
+    - git config --system http.sslcainfo /etc/ssl/certs/ca-certificates.crt  
 
-<GBS, MIC>  
-sudo apt-get install gbs, mic  
-~/.gbs.conf 설정  
+    2) GBS, MIC  
+    - sudo apt-get install gbs, mic  
+    - ~/.gbs.conf 설정  
 
-<Tizen SDK용 JRE 설치>  
-http://www.oracle.com/technetwork/java/javase/downloads/index.html  
-tar -xvf jre-8u72-linux-i586.tar.gz  
-sudo mkdir -p /usr/lib/jvm/jre1.8.0_72  
-sudo mv jre1.8.0_72 /usr/lib/jvm  
-sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jre1.8.0_72/bin/java 0  
-sudo update-alternatives --set java /usr/lib/jvm/jre1.8.0_72/bin/java  
-java -version  
+    3) Tizen SDK용 JRE 설치  
+    - http://www.oracle.com/technetwork/java/javase/downloads/index.html  
+    - tar -xvf jre-8u72-linux-i586.tar.gz  
+    - sudo mkdir -p /usr/lib/jvm/jre1.8.0_72  
+    - sudo mv jre1.8.0_72 /usr/lib/jvm  
+    - sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jre1.8.0_72/bin/java 0  
+    - sudo update-alternatives --set java /usr/lib/jvm/jre1.8.0_72/bin/java  
+    - java -version  
