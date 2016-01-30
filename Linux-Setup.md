@@ -1,9 +1,9 @@
-1. Network
-10.113.69.28
-255.255.25.0
-10.113.69.1
-DNS: 10.41.128.98,165.213.246.161
-Proxy Configuration URL: http://sRnD.sec.samsung.net:8088/samsungsel.pac
+1. Network  
+10.113.69.28  
+255.255.25.0  
+10.113.69.1  
+DNS: 10.41.128.98,165.213.246.161  
+Proxy Configuration URL: http://sRnD.sec.samsung.net:8088/samsungsel.pac  
 
 2. Proxy
 1) /etc/profile에 추가
