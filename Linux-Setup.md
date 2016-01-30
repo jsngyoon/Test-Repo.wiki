@@ -32,12 +32,12 @@ Acquire::https::proxy "http://10.112.1.184:8080/";
 
 4. Samba 설치  
 - sudo apt-get install samba smbfs  
-- sudo smbpasswd -a jsyoon  
+- sudo smbpasswd -a userID  
 - /etc/samba/smb.conf에 추가  
 [jsyoon]  
 comment = samba dir  
-path = /home/jsyoon  
-valid users = jsyoon  
+path = /home/userID  
+valid users = userID  
 public = yes  
 writable = yes  
 - sudo service smbd restart  
@@ -52,8 +52,8 @@ writable = yes
 
 8. Tizen 개발 환경 설치  
 <git>  
-git config --global user.name "Jaeseung Yoon"  
-git config --global user.email "jsyoon@samsung.com"  
+git config --global user.name "John Doe"  
+git config --global user.email "xxx@yyy.zzz"  
 git config --global http.proxy http://10.112.1.184:8080  
 git config --global https.proxy http://10.112.1.184:8080  
 git config --system http.sslcainfo /etc/ssl/certs/ca-certificates.crt  
