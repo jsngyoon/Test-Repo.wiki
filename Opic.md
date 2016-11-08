@@ -16,6 +16,24 @@ Fiannly, I think the most important thing in my life is doing my best. Sometimes
 
 Ok. that's pretty much of myself. Nice to meet you and thank you.
 
+2. Describe neighborhood.
+
+OK. Let me tell you about my neighborhood. 
+
+I live in an apartment with my family, which is located in Seoul, the capital city of Korea, as I mentioned earlier. My neighborhood is very quiet and safe since it's mainly a residential area with many security guards for apartments.
+
+There are many amenities about my neighborhood such as parks, hospitals, schools and convenience stores. Also we have a convenient subway system which enalbes us to go around the town safely with traffic jam.
+
+I can see many students around my neighborhood since we have a large elementary school near my house. Also I can see their parents, elderly people. 
+
+Overall, I guess my neighborhood is a good place to live.
+
+3. Memorable experience in neighborhood.
+
+
+
+
+
 
 
 
