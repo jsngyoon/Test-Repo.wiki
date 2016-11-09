@@ -32,11 +32,16 @@ Overall, I guess my neighborhood is a good place to live.
 
 Let me tell you about my memorable moment around my neighborhood.
 I think it was about a year ago when my company moved closer to my house.
-Before my company moved, it took me about 1 hour from my house to my office and vice versa.
+Before my company moved, it took me about 1 hour from my house to my office and vice versa, which means 2 hours round-trip.
+
 On the first day I went to my new office near my house, I found out that it only took about 10 minutes.
 And then I suddenly realized that I was given more than 1 and a half hour's free time everyday.
+
 So since that day, the quality of my life improved a lot. I could spend more time with my family or I could go to a gym and exercise or I could watch a movie I like and so on.
-I felt like that day is the new beginning of my life and that why I could not forget that day.
+
+I felt like that day was the new beginning of my life and that why I could not forget that day.
+
+4. Changes in neighborhood
 
 
 
