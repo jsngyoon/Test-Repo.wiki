@@ -30,7 +30,11 @@ Overall, I guess my neighborhood is a good place to live.
 
 3. Memorable experience in neighborhood.
 
-
+Let me tell you about my memorable moment around my neighborhood.
+I think it was about a year ago when my company moved closer to my house.
+Before my company moved, it took me about 1 hour from my house to my office and vice versa.
+But after my company moved, it only takes 10 or 15 minutes to go to my office.
+Until my company moved, I didn't know how good it was to have a office close to my house.
 
 
 
