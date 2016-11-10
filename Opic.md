@@ -44,6 +44,14 @@
 
     I'd like to tell you about changes in my neighborhood.
 
+    I don't remember all the changes during 10 years but the most important change I can think of is that we had a new subway station near my house. It's within 10 minutes walking distance from my house.
+
+    When it was under construction, however, we had such a terrible traffic jam that walking people are faster than cars.
+
+    But now, after the new subway station was built, there is no traffic jam and I can go anywhere in the city safely by using the subway. 
+
+I'm pretty sure that all the people in my neighborhood are satisfied and happy now, which is the reason I remember it as the most important change in my neighborhood.
+
 
 
 
