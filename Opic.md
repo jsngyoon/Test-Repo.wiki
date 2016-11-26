@@ -11,6 +11,7 @@ I went on a business trip alone to San Jose in 2011. My company still has a banr
 I'd like to tell you about Jeju island of Korea, which is one of the most favorite places to travel in Korea. The reason is that it has beautiful exotic scenery since it's located in south see of Korea and it was created by volcanic activity as I mentioned earlier. It has many beautiful beaches to south Pacific occeans. Due to volcanic activity, there are many wonderful waterfalls and amazing caves. Also the stones and rocks of Jeju Island are all black and they have many holes outside. Nowadays they developed the walking courses around the whole island so that you can walk and enjoy the whole island as much in detail as you like.
 
 4. Oversees trip
+
 My family went on a trip to Hawaii in 2011. It took about 10 hours from Korea and Hawaii. It was december and very cold in Korea but when we got out of the Hawaii airport we felt like it was very nice summer there. He stayed in a small hotel near Wakiki beach so that my son could enjoy the beach easily. One day we got on the boat for snorkeling far away from the beach. At first it was a little bit scary because the water was deep but soon I found the see turtles swimming 10 meters under the surface and it was a wonderful experience drifting together with see turtles. Another day we went for fishing on the boat and my son was so happy because luckly he got a little fish and it was his first time in fishing. For other days we just went on a beach and my son enjoyed the surfing with the kids on the beach and my wife and I were happy looking at my son surfing happily. We also usually went on shopping after dinner and bought some suveniors. Hawaii is one of the places I would like to visit again especially with my family.
 
 5. I’d like to know about the forms of transportation in your city. What kinds of
@@ -30,4 +31,4 @@ That's all.
 happened? Where were you going? Tell me about a memorable experience when you
 used a different form of transportation.
 
-
+It was 2 years ago when I developed a new tablet model. There was an emeregency call from the factory in Gumi city, which is more than 200 km away from my office in Suwon city. It takes about 3 and a half hours from Suwon to Gumi by car. But I have to be there in one hour. I was embarassed and don't know what to do before my boss told me to check the company helicopter schedule between two citys and I found that there was a helicopter leaving in 30 minutes. Luckily I got on the helicopter and I could be in Gumi factory within time. But during the flight it was so noisy and bounced a lot so that I felt like I was in a roller coaster. Anyway that was my unusual experience of different types of transportation.
