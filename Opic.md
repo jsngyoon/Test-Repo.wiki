@@ -13,5 +13,21 @@ I'd like to tell you about Jeju island of Korea, which is one of the most favori
 4. Oversees trip
 My family went on a trip to Hawaii in 2011. It took about 10 hours from Korea and Hawaii. It was december and very cold in Korea but when we got out of the Hawaii airport we felt like it was very nice summer there. He stayed in a small hotel near Wakiki beach so that my son could enjoy the beach easily. One day we got on the boat for snorkeling far away from the beach. At first it was a little bit scary because the water was deep but soon I found the see turtles swimming 10 meters under the surface and it was a wonderful experience drifting together with see turtles. Another day we went for fishing on the boat and my son was so happy because luckly he got a little fish and it was his first time in fishing. For other days we just went on a beach and my son enjoyed the surfing with the kids on the beach and my wife and I were happy looking at my son surfing happily. We also usually went on shopping after dinner and bought some suveniors. Hawaii is one of the places I would like to visit again especially with my family.
 
+5. I’d like to know about the forms of transportation in your city. What kinds of
+transportation do you use during the week and on weekends?
+
+There are 2 types of transportation. One is bus and the other is subway. I usually take subway during week and weekends. The reason I prefer subway is that there is no traffice jam in subway and there are many subway lines in the city so that I can go anywhere in the city. Also the subway station is very close to my house. It only takes 10 minutes on foot from my house to the subway station. One more reason is that subway is especially good if the weather is bad like raining or too cold or too hot becuase you don't need to go outside when you have to change the lines compared to buses. Well.. that's why I prefer to take the subway.
+
+6. Let’s talk about your typical day when you leave the house. How do you usually go to
+work or school? What types of transportation do you normally use to get to the
+destination? Tell me about your typical morning commute from the beginning to the
+end.
+
+About a year ago my company moved close to my house. It only takes 10 minutes from my house to my office by car and there's no traffic jam on the way. So I go to work by driving my car. But before my company moved I went to the subway station near my house and took the orage line number 3 and took off at Yanjae station. Then I took a company commute shuttle bus outside the Yangjae station. From Yanjae station to my previous far office it usually took about 40 minutes. 
+That's all.
+
+7. When was the last time you took a different type of transportation than usual? What
+happened? Where were you going? Tell me about a memorable experience when you
+used a different form of transportation.
 
 
