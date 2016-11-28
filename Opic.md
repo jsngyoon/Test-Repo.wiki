@@ -11,4 +11,5 @@ The last time I went shopping was last weekend. I went to Emart which is near my
 What is your favorite restaurant? Why do you like to go to that restaurant? What is
 the best meal you had at that restaurant? Tell me everything in detail.
 
-My favorite restaurant is called Mitania, which is a Japanese restaurant within 10 minutes walking distance from my house. 
+My favorite restaurant is called Mitania, which is a Japanese restaurant within 10 minutes walking distance from my house. Actually one more reason why it is my favorite restaurant is that my son loves the port cutlet of that restaurant. It's pretty much popular that you have to wait for half an hour or even an hour before you get seated during weekends. The best meal I had there is raw fish and sushi with some beer. For sliced raw fish, the thickness of the slice is important for a chewy texture and they have a perfect thinkness. And for sushi, it should be sticky enough to keep the shape while picking it up with chop stick upto the mouth. But right after it gets inside the mouse, it should be soft enough to make you feel it's melting and their sushi is perfect. My wife likes raw fish and sushi too. So all of my family could have nice and happy meal.
+
