@@ -13,3 +13,15 @@ the best meal you had at that restaurant? Tell me everything in detail.
 
 My favorite restaurant is called Mitania, which is a Japanese restaurant within 10 minutes walking distance from my house. Actually one more reason why it is my favorite restaurant is that my son loves the port cutlet of that restaurant. It's pretty much popular that you have to wait for half an hour or even an hour before you get seated during weekends. The best meal I had there is raw fish and sushi with some beer. For sliced raw fish, the thickness of the slice is important for a chewy texture and they have a perfect thinkness. And for sushi, it should be sticky enough to keep the shape while picking it up with chop stick upto the mouth. But right after it gets inside the mouse, it should be soft enough to make you feel it's melting and their sushi is perfect. My wife likes raw fish and sushi too. So all of my family could have nice and happy meal.
 
+There are many different kinds of appointments people make. These can be appointments with a doctor, friend, family, or someone else. What kinds of appointments do you usually make with people?
+
+I usually make an appointment with my friends to have dinner together. When we meet we uaually have beer and talk about daily life. Sometime we discuss a schedule for a trip together but it's difficult to get an agreement. I also make an appointment with a doctor to have my eyes examed every 6 month. For a special occasion, I make an appointment with my family. We usually have a nice dinner and take a lot of pictures.
+
+What do you usually do when you make an appointment? What are the steps you take and what do you consider when you make an appointment? Please tell me in detail.
+
+Let me tell you about the steps I take when I make an appointment. First I check the schedule like date and time. Next I check the place we meet. Last I call the person to see if everything's ok with him or her. If there's any issue I give the person another option until we both agree on the meeting schedule.
+
+What do you have to do to acquire an ID card? What are the steps you take to get
+it? Tell me all the procedures you have to follow.
+
+Let me tell you about the steps I take to get a passport. First I need to prepare your photo, which is required when you submit application. Then I go to local office for passport and fill out the passport application form. Next I submit the application with photo I prepared before. It usually take 3 or 4 days until you get your passport after application so you need to visit the local office again to recieve you passport. That's all.
