@@ -44,8 +44,12 @@ Ok. I'll start now. Hello? Is this car rental office? I'd like to rent a vehicle
 
 ### I am sorry, but there is a problem that you need to resolve. When you arrive at home, you found out the house had been robbed. Call the police and explain what happened. Then ask them to come and investigate this matter as soon as possible.
 
-Ok. I'll start now. Hello. Is this the police station?  I just came in to my house and found out that my house had been robbed. One window is broken and my living is all messed up. Could you come to my house right away? Also I have a CCTV outside of my house so please check the tape too. I'll be waiting and please hurry up. Thank you.
+Ok. I'll start now. Hello. Is this the police station?  I just came in to my house and found out that my house had been robbed. One window is broken and my living is all messed up. Could you come to my house right away? Also I have a CCTV outside of my house so please check the tape too. I'll be waiting without touching anything in my house and please hurry up. Thank you.
 
 ### I am sorry, but there is a problem you need to resolve. You realize you are sick on the day of a performance. Call your friend and explain your situation. Then give some solutions to handle this matter.
 
+Ok. I'll start now. Hello, John, this is Jaeseung, How are you doing? Ok. I'm calling you about the performance today. I'm very sorry but I feel very sick now and I don't think I can go to the performance with you today. Instead I can call Tom and ask him to go with you if you like. Or you can go with any one of your friends. I'm really sorry again and I'll make it up to you later. Bye-bye.
+
 ### I’d like to give you a situation to act out. You are planning to go on vacation with your family next week. Unfortunately, you have an important meeting at work on the day of the trip. Call one of your family members and explain the situation. Then give three or four options to solve the problem.
+
+Ok. I'll start now. Hello dad, this is Jaeseung. How are you doing? Great I feel good too. Dad, I'm calling you about our vacation next week and I have a problem. My boss just called me and I have to attend a meeting on the day of the trip. So I think about some options. First you can go ahead and I'll join you later the next day. Second I can call the travel agency and ask if we can change our schedule if you don't mind. Or you can go on a vacation without me. You don't have to answer it right now. Take you time and let me know by tomorrow. I'm really sorry again, dad. See you later. Bye.
