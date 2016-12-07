@@ -253,8 +253,319 @@ The movie did very well in the box office.
 It was one of the most memorable movies I have watched in recent years.
 
 7-4. 과거-현재 영화 작품들의 변화
+I used to watch Hollywood movies quite often in the past.
+But now, I enjoy watching Korean movies.
+They have become much better than in the past.
+They are a lot better in quality.
+For example, I recently watched a great Korean movie called Lucky.
+The movie was about funny things happening to a professional killer who lost his memory after head injury.
+The movie was very entertaining and funny as well.
+Korean movies these days are hitting the record in the bos office.
+Many movies are also being release in other contries.
+Overall, Korean films have become a lot better in quality than in the past.
 
 7-5. 최근 영화계 화제, 트렌드
+The buzzword in the movie industry these days in 3D or 4D.
+Many movies are shot 3D and people are getting used to the concept.
+Some movies are released 4D as well.
+Many movies theaters have built premium theaters because of this trend.
+Meanwhile, the 3D trend has moved on to the DVD industry as well.
+Overall, 3D technology is giving movie-goers more to choose from.
+So, once again, the key topic in the movie industry these days in 3D or 4D.
+
+8-1. 일반적인 SNS 게시물 종류
+People post up various things on their social networking sites.
+Many people post pictures to share with other people.
+Next, some pleple post up video clips that they shot.
+Some people post up links to news articles or news clips.
+Poeple also leave messages on their postings.
+People leave replies on other people's postings.
+Last of all, companies post up ads for marketing purposes.
+Meanwhile, some people make status updates several times a day.
+Other just do that once every now and then.
+It's different from person to person.
+
+8-2. SNS 개인적인 이용 성향
+I make status updates on Facebook once every now and then.
+I most often post pictures on my Facebook page.
+I leave a short message about what the picture is about.
+I also mention where the picture was taken.
+Next, I like to take selfies off and on.
+I like to post them up on the spot.
+People leave replies on my postings, and vice versa.
+
+8-3. 기억에 남는 SNS 게시물
+I remember one of my friends posting pictures of his wedding a year ago.
+He was 48 years old and he looked so happy because he finally got married.
+I remember him posting pictures of his baby this year.
+The baby was adorable.
+I also remember my friend posting pictures of the Korean barbeque he was having.
+It looked really good and made my mouth water.
+I also remember seeing a very funny video clip on Facebook.
+It was hilarious and it made me crack up.
+Overall, these are the postings I remember.
+
+8-4. SNS 상에서의 예의
+People can be quite rude on social networking sites.
+Some people post up mean comments about other people.
+Soem people use vulgar language in their postings.
+Some people spread groundless rumors on social networking sites.
+I think these people are very irresponsible.
+They just don't know any better.
+I think we should be polite to others online too.
+After all, we are what we way and how we act even on the internet.
+
+8-5. SNS 상에서의 소문
+Groundless rumors often spread on social networking sites.
+It all starts with someone posting something that is not true.
+These romors often spread very fast.
+In fact, some rumors go viral.
+For example, there were tons of rumors about a scandal involving a top star.
+Many of the postings were not true.
+Some created a lot of controversy and confusion.
+I think people post groundless rumors to get attention from others.
+But they sometimes get sued from the victims.
+Overall, I think posting groundless rumors online is a very bad thing to do.
+
+9-1. 걷기(산책) 습관 묘사
+I try to go for walks whenever I can.
+I sometimes take walks right after lunch.
+I sometime do that in the evening after dinner.
+I think taking a walk is one of the easiest ways to get some exercise.
+It also helps me clear my head.
+I normally go to parks to take walks.
+Some people walk the dogs while they take walks themselves.
+Overall, it feels refreshing after taking a walk.
+I plan on talking walks whenever I have the chance.
+
+9-2. 최근 걷기(산책) 경험 서술
+The last time I went for a walk was last weekend.
+I went to the park I normally go to.
+Before I left the house, I first filled a bottle with water.
+Then I wore running shoes and a warm jacket because it was quite chilly.
+When I got to the park, I first stretched my legs to warm up.
+And then, I started to walk.
+I did several laps around the park.
+When I got back home, I took a shower right away.
+It felt very good after the walk that day.
+
+9-3. 걷기(산책) 처음 하게된 계기 및 이유 변화
+Frankly speaking, I didn't like taking walks long time ago.
+However, I found that my body wasn't what it used to be as I got older.
+So I wanted to get back into shape and my doctor recommended to take walks.
+They said it was the easiest way to get some exercise.
+So one day, I decided to give it a try myself.
+I first started with light walking.
+And then I walked a little more every time I walked.
+Now I really enjoy taking walks whenever I have the chance.
+Overall, I think walking is a great simple way to get some exercise.
+
+10-1. 일상적으로 사용하는 기술 묘사
+I use my cell phone every single day.
+Smartphones have become a big part of our lives.
+First of all, I can get access to the internet on my phone.
+The internet on smarphones has become a lot faster these days.
+I pretty much do everything on my phones now.
+I do searches to seach for things most often.
+I also listne to music with my phone.
+My phone is also my camera.
+I take most of my pictures with my phone.
+I often post them up on the spot.
+Next, I use my phone as GPS. It helps me get to place I want to go.
+And then I do mobile banking on my phone.
+Last of all, my phone is my address book.
+All my contact info is on my phone.
+Overall, I cannot image living without my phone now.
+
+10-2. 새로운 기술 접했을 때 불편했던 경험
+I remember when I bought a new smarphone early this year.
+I used to use an iPhone and switched to Samsung Galaxy S7.
+It was a new model, so I was not used to the new features.
+It was quite frustrating becaues I had trouble doing some basic things.
+I had trouble customizing my phone.
+And then I had trouble moving my previous data to my new phone.
+Plus, I was not used to the keypad.
+So it took me a long time to type in something.
+In fact, it took ke a full week to get used to my new phone.
+Overall, I think this is a common thing people experience when they get a new phone.
+
+10-3. 기술 과거-현재 비교, 변화
+phones have changed a lot in the last 20 years.
+Phone today can do a lot more than just making calls.
+You can get access to the internet with your phone.
+So you can pretty much do everyting on the move.
+You can surt the internet, do searches or check your email on your phone.
+You can take high-quality pictures with your phone and post them online on the spot.
+Also many people use their cell phones as the scheduler or alarm.
+People call smartphones all-in-one devies because they can do so much.
+Having a cell phone today makes a big difference.
+
+10-4. 기술 관련 문제점
+Smartphones are very convenient but they do have some side effects.
+First of all, we can get distracted because we do so many things on our phones.
+We constantly check our phones throughout the day.
+Plus, many poeple are glued to their phones.
+They just cannot put them down.
+I remember when I was getting some work done recently.
+However, my phone kept ringing every minute.
+I couldn't concentrate on what I was doing.
+It made me realize how much our phones could disturb our daily lives.
+Once again, our phones can be a distraction at times.
+
+11-1. 사람을 건강하게 하는 습관 묘사
+People say you are what you eat.
+So you have to eat healthy and reguraly.
+You have to have balanced meals.
+You have eat a lot of veggies and fruits as well.
+Also, I think being healthy has to do with exercising.
+You have to work out as often as you can.
+Plus, personal hygiene is very important.
+Washing your hands well can help prevent diseases.
+Last of all, I think you have to stay positive.
+If you have a positive mindset, you will get less stress.
+Overall, I think these are the things that make a person healthy.
+
+11-2. 개인적 건강 유지 방법
+To stay healthy, I try to work out as often as I can.
+Working out is not easy but I try my best.
+Of course, I try to eat properly as well.
+I try to eat a lot of veggies and fruits.
+I try not to eat too much or too late.
+Also I try to wash my hands well as often as I can.
+Last of all, I always try to stay positive.
+I try to look on the bright side of things.
+This way, I can get less stress.
+So that's how it is.
+These are some of the things I do to stay healthy.
+
+11-3. 건강상의 문제, 대처 방법
+One of the most common reasons to lose you health is stress.
+If you get too much stress, you could lose your health.
+If you lose your health, you lose everything.
+The best way to stay healthy is to be positive.
+Of course, this is easier said than done.
+But you always have to try.
+You always have to look on the bright side of things.
+So once again, having a positive mindset is the key when it comes to our health.
+
+11-4. 과거-현재 건강에 대한 인식 변화
+In the past, people just did what was common sense for their health.
+They tried to eat well, work out and get enough sleep.
+But now, people have become a lot more health-conscious than in the past.
+Plus, people can find out about their health much more easily.
+Also, people get medical check-ups regularly.
+If something is worng with their health, they can do something about it earlier.
+So once again, people have become more health-conscious than in the past.
+
+12-1. 우리나라의 재활용 실천, 본인의 재활용 습관
+Recycling is very well-practiced in Korea.
+It is a daily routine people engage in.
+People gather cans, plastic, paper, and glass separately at home.
+They take them out to a desiganted area for the recycling outside.
+It's normally next to the dumpster for regular garbage.
+Personally, I have three kinds of garbage cans at home.
+One is for regular garbage, the other is of food waste, and the list is for the recycling.
+I throw away cans, paper, plastic, and glass in the recycling basket.
+And then I take them out separately.
+I do that at least twice a week on average.
+I noramlly take them out the recycling on my way out.
+Overall, it feels like a hassle to recycle sometimes, but recycling is eco-friendly.
+It helps us produce less garbage and reuse our natural resources.
+I'm glad that I'm practicing recycling myself.
+
+12-2. 재활용 관련 기억에 남는 에피소드
+I remember when I took out the recycling last winter.
+I carried out big box to the designated area.
+So it's difficult for me to see the road clearly and the road was slippery due to ice and snow.
+Suddenly I slipped and fell down on snow.
+And I found that I got a huge bruise on my knee.
+Ever since that incident, I make sure to be careful when I'm taking out the recycling.
+
+12-3. 재활용 과거-현재 비교, 변화
+Back in the day, people did not recycle in Korea.
+However, there used to be a recycling day at school.
+Students used to take scrap paper to school on this day.
+I remember doing that myself when I was a kid.
+But these days, recycling is practiced systematically all across Korea.
+It has become a daily routine that people are very used to.
+I think Korea is a great example when it comes to recycling now.
+
+13-1. 건강한 음식, 건강에 좋은 이유
+Veggies and fruits are good for our health.
+They contain a lot of viamins and fiber.
+I try to eat them as much as I can.
+For example, fruits such as oranges have a lot of vitamin C in them.
+Plus, veggies such as cabbages have a lot of fiber in them.
+Beans and tofu are good for our health as well.
+That's because they have a lot of healthy protein in them.
+Also, peole these days eat a lot of organic food.
+Because they were not grown with chemicals, they are much healthier.
+The only problem is that they are a bit pricey.
+As for drinks, drinking a lot of water is very healthy for us as well.
+
+13-2. 건강한 음식을 처음 접해본 계기
+My mom used to be very big on healthy food when I was a kid.
+She used to make us eat our veggies every day.
+I remember not wanting to eat veggies back then.
+She also made us drink milk every single day.
+As I get older, I'm learning the importance of eating healthy myself.
+I'm trying to eat healthy as much as I can.
+I'm also trying to cut back on salty food.
+After all, you are what you eat.
+
+13-3. 건강한 음식을 먹어본 경험
+One of the healthiest foods in the world is Korean kimchi.
+Kimchi is spicy fermented cabbage dish Koreans eat every day.
+It is one of the staple foods on the dinner table.
+Kimchi is very rich in vitamins
+It is known to strenthen our immune system.
+In fact, kimchi was selected as one of the healthiest foods in the world.
+There are dozens of varieties of kimchi.
+I have kimchi every single day when I have meals.
+I actually had some today during lunch.
+Once again, kimchi is one of the healthiest foods I have every day.
+
+13-4. 식품 구매 방식의 변화
+People used to buy groceries at traditional markets long time ago.
+But now, many people go to large discount stores for grocery shopping.
+These stores are very large in size.
+You can find almost everything there.
+They have good-quality goods there.
+They also have good prices, so you can get good deals there.
+Plus, you can also get groceries online these days.
+The groceries are delivered to your home.
+It takes much less effort and time.
+So, once again, the way people buy groceries has changed a lot over the years.
+
+13-5.
+I remember watching the news about a massive food poisioning incident at a school several years ago.
+Something was wrong with the food the students ate at the cafeteria.
+The food went bad because it was summer time.
+Most of the students were hospitalized.
+The health authorities announced that the cause was E.coli.
+The incident was top news throughout that week.
+Ever since the incident, I always make sure to be more careful when I'm eating something especailly in the summer.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
