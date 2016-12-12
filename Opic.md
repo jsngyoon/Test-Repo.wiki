@@ -60,7 +60,7 @@ All in all, these are the changes I remember.
 There are many problems that can happen at our home.
 First, things may not work properly.
 I remember when the light bulbs went out so I had to replace the light bulbs in the bathroom.
-Next, something may break at our homes.
+Next, something may break at our home.
 In fact, I remember breaking a dish while I was doing the dishes recently.
 Also, there may be a leakage somewhere in the house.
 I remember when the water leaked from the ceiling in the bathroom and we had to call a repair person to fix it.
@@ -74,7 +74,7 @@ Back in the day, they used to be about 5 to 10 stories high.
 But now, even my apartment has 46 stories.
 Also, old apartments used to be built in the same structure.
 But the apartments built nowadays have various structures so that even apartments in the same complex have different types of layouts.
-Overall, these are the differences between apartments beteen the past and now.
+Overall, these are the differences between apartments in the past and now.
 
 3-5. 집 렌트 할 때 어려움 or 주택시장 문제점들
 There are many problmes that can occur in the housing market.
@@ -85,7 +85,7 @@ Next, people may not like the structure of the house.
 Also, the location may be a problem as well.
 Last of all, the rent may be too high even though they may like the house.
 Overall, finding a house you like is not easy at all.
-You have to do you homework and do a lot of lefwork to find the right house for you.
+You have to do you homework and do a lot of legwork to find the right house for you.
 
 4-1. 좋아하는 음악 장르/가수 (비교)
 I don't have a particular jenre I like when it comes to music.
@@ -537,7 +537,7 @@ The groceries are delivered to your home.
 It takes much less effort and time.
 So, once again, the way people buy groceries has changed a lot over the years.
 
-13-5.
+13-5. 식품 요염에 대해 들은 뉴스
 I remember watching the news about a massive food poisioning incident at a school several years ago.
 Something was wrong with the food the students ate at the cafeteria.
 The food went bad because it was summer time.
@@ -545,6 +545,234 @@ Most of the students were hospitalized.
 The health authorities announced that the cause was E.coli.
 The incident was top news throughout that week.
 Ever since the incident, I always make sure to be more careful when I'm eating something especailly in the summer.
+
+14-1. 우리나라 사람들의 패션 묘사
+I think Koreans are quite fashionable.
+They like to follow the latest fashion trends.
+Plus, Korea has four distinct seasons.
+So, people wear different clothes for every season.
+Natually, fashion styles are seasonal.
+Also, many fashion trends start on TV.
+If there is popular drama on TV, that fashion style becomes in the drama a trend.
+The trends include certain type of clothing.
+They also include fashion items such as bags, shoes, and accessories.
+Once again, Korean are quite fashionable.
+They are good at following fashion trends.
+
+14-2. 본인이 좋아하는 옷, 오늘 입은 옷
+I like to follow my own style when it comes to fashion.
+First, when I go to work, I have to wear formally.
+I noramlly wear business casual. We don't have to wear a suit.
+When I don't go to work, I like to dress cacually.
+I don't like to dress up too much.
+I also like clothes that are comfortable.
+I'm interested in fashion trends but I don't always follow them.
+I just buy things that look good on me.
+As for colors, I wear brighter colors in the summber and darker colors in the winter.
+I'm wearing a dark pants and grey sweater now.
+Overall, I'm not that fashionalbe when it comes to fashion.
+However, I pay attention to detail when I dress up.
+
+14-3. 최신 패션 트렌드, 과거-현재 비교
+Compared to the past, the media plays a much bigger role when it comes to fashion.
+TV shows have a big impact on how people dress.
+In fact, many hot trends start on TV.
+Fashion magazines also play a big role.
+This trend is much more evident than in the past.
+Plus, due to the internet, it's much easier to see new fashion trends.
+That's why people have become a lot more fashionalbe than in the past.
+There are a lot of online fashion malls where people buy the latest fashion items.
+Once again, people can get access to the latest fashion trends more easily.
+That's the biggest difference between fashion trends in the past and now.
+
+15-1. 살아가며 잡는 다양한 예약
+I make various appoitments in my life.
+I make doctor appointments, dentist appointments or hair appointments.
+I make all appointments over the phone.
+When I feel sick, I go see the doctor.
+I call and make an appointment first.
+I also make regular appointments at the dentist.
+I get check-ups and or get my teeth cleaned.
+I also go see the dentist when I have a cavaty or a toothache.
+Also I make appointments to get my hair done.
+I go to the hair salon to get a haircut.
+Overall, I can save time by making reservations bacuase I don't have to wait.
+
+15-2. 과거 예약 경험
+The last appointment I made was at the hair salon.
+I needed to get a haircut.
+I called the hair salon and made an appointment.
+I got there on time and gave them my name.
+First, they shampooed my hair.
+Next, my hair-dresser asked me how I wanted to do my hair.
+I didn't want a big chnage so I just trimmed my hair a litte bit.
+After I was done, they shampooed and dried my hair.
+And then I went to the counter and paid for the haircut.
+Overall my hair-dresser did a good job.
+I was safisfied with the new look.
+
+15-3. 예약 관련 에피소드
+I remember when I was supposed to get my hair done.
+I had an appointment at the hair salon on a Sunday.
+But something came up suddenly and I couldn't make it to the appointment.
+I called the hair salon and told them I couldn't go.
+I asked them to reschedule my appointment.
+Eventually I made a new appoitment and I got my hair done a few days later.
+I also remember getting the flu a few month ago.
+I was so sick that I couldn't get out of my bed.
+I had to see the doctor.
+I called and made an appointment at a local clinic.
+However, when I got there, there were so many patients waiting.
+I had to wait roughly a half an hour, even though I had an appointment.
+They thirty minutes felt like 3 hours because I was so sick.
+Finally I saw the doctor.
+I got a shot and I also got some medication prescribed.
+The doctor told me to get plenty of rest.
+
+16-1. 우리나라의 도서관 묘사
+Libraries look pretty much the same in Korea.
+When you walk into the main entrance, you can see the reception desk.
+Normally you need a pass to get in.
+When you walk into the main hall, you can see tons of books on the bookshelves.
+Plus, there are sections for periodicals such as newspapers and magazines.
+Libraries are digitized these days so you can search for books on computers.
+It's much easier to search for books or journals.
+I used to go libraries when I was in school but I hardly go to libraries now.
+So, once again, libraries in Korea look pretty much the same as libraries in other countries.
+
+16-2. 도서관에서 사람들이 하는 일
+People typically go to libraries to read books.
+Many people read books there on the spot.
+They can also check out books if they want to.
+Some people go to libraries to studay as well.
+Students study for their tests at their school libraries.
+Libraries get packed with people during mid-terms or finals.
+Meanwhile, there are people who go to libraries to get work done.
+You can see many people doing research or writing reports.
+I normally go to the library when I need to concentrate on something.
+It's very quiet there and I can concentrate on what I'm doing.
+So, there it is. People go to libraries to read books, to study or to get work done.
+
+16-3. 과거-현재 도서관 비교
+Libraries have chnaged a lot over the years.
+The biggest chnage is digitization.
+We hear the phrase "digital library" quite often these days.
+Back in the day, we used to look for books by ourselves.
+But now, everything is digitized and is on computers.
+It's much easier to search for books and articles.
+We can read them on the computer screens too.
+Of course, there are people who like to read book in old-fashioned way.
+So, once again, digitization is the biggest change that has happened to libraries.
+
+17-1. 명절/휴일 보내는 방법
+There are two big family holidays in Korea.
+One is the lunar new year's holiday and the other is the 추석 holiday.
+Family members get together to celebrate these holidays.
+Many people visit their hometowns to meet their family.
+They exchange a lot of presents and gifts.
+There are two traditiaonal customs people follow.
+They hold traditional memorial ceremonies called 차례 to remember their ancestors.
+And then they visit their ancestors' graves to pay their respects., which is called 성묘.
+These are costoms that have been going on for a long long time.
+So these are the two biggest holidays in Korea.
+
+17-2. 기억에 남는 명절/휴일 추억
+I remember going to my parents' house last holidays.
+I saw one of my cousins there.
+She was married and I met her husband for the first time.
+I had the chance to talk to them for a while.
+They told me how they met and how they fell in love.
+They said they met at work.
+Her husband seemed very nice and I liked him very much.
+I was very happy for them.
+So that's the incident I remember.
+Meeting a new family member like this is always memorable.
+
+17-3. 
+Holiday customs haven't chnaged that much in Korea over the years.
+Many traditions we follow have been around for ages.
+Families get together at one place to celebrate holidays.
+They cook holiday food and eat it together.
+They do a lot of catching up spending a lot of time together like this.
+Also, people exchange gifts with one another during holidays.
+Of course, there are some people who go on trips.
+Family holidays are quite long so people use the opportunity to go overseas.
+We see more and more people doing that these days.
+Overall, holiday customs have been pretty much the same for a long time.
+
+18-1. 자유시간을 보내는 방법
+I like to watch movies in my free time.
+Sometimes I go to the movies or I just watch movies at home.
+I don't have any particular jenre I like.
+I just watch whatever is fun at that point of time.
+I just watch movies that top the charts.
+It doesn't matter if it's romantics comedy or sci-fi.
+For instance I recently watched a Korean movice titled Lucky.
+It was quite thrilling and I really enjoyed it.
+I liked the storyline and the acting in the movie.
+The movie did very well in the box office.
+So once again, I watch movie quite often when I have some free time.
+
+18-2. 지난 번에 자유시간에 무엇을 했는지
+I remember getting together with my friends for a drink several weeks ago.
+I went to a fancy pub for some beer.
+I ordered a combo dish with various side dishes.
+The food and drinks tasted extra good that day since I was starving.
+We ended up drinking quite a lot that day.
+I got completely drunk and I don't remember how I got home.
+As you can expect, I had a pretty bad hangover the next day and it took me quite a while to sober up.
+But overall, it was a very enjoyable gathering with my friends.
+
+18-3. 어렸을 때 자유시간은 어땠는지
+As far as I remember, I didn't have that much free time when I was a kid.
+All I remember was studying day and night.
+I went to school early in the morning and got back home late in the afternoon.
+Then I had to go to cram schools after class and Furthermore I had to stay up late to finish my homework.
+I did that for most of my school years.
+I especially didn't have much time in my senior year of high school.
+I was busy preparing for college entrance exam.
+However, I do remember spending a lot of time with my family.
+My parents were quite family-oriented.
+We used to spend quality time together on the weekends.
+We went on picnics or trips off and on.
+Once again, I didn't have that much free time when I was a kid.
+But I spent a lot of time with my family.
+
+19-1. 신규 휴대 전화 구매 문의
+Hi there, I'm calling to inquire about buying a new cell phone.
+I'm currently using iphone and I've had it for more than 2 years.
+Do you have Samsung Galaxy S7 in stock?
+Do you have them in silver or gold?
+How much is the price for that model?
+I wonder if you have any promotions going on currently.
+Do you have a web site I can see by any chance?
+Can you give me any recommendations?
+I would like to come it to look at some phones.
+Until when are you open? I get off work at six, Are you open till then?
+
+19-2. 신규 휴대전화 문제점 설명
+Hi, there. I'm a customer who bought a cell phone at you store a week ago.
+I'm afraid there's something wrong with my phone.
+First, the phone is not charging properly.
+Next, it uses up the battery too fast.
+Last of all, it turns off by itself.
+I actually get a refund on this and watn to buy a new phone.
+Tell me when I can visit your store.
+Ok. I'll be on my way now.
+See you soon. Bye.
+
+19-3.
+I once remember when my cell phone broke.
+I dropped my cell phone by accident and the screen cracked.
+It was quite frustrating.
+I had to take it in for repairs.
+I went to the Samsung service center.
+I had pay some money to replace the screen.
+Ever since that accident, I make sure to be more careful not to drop my cell phone.
+Plus I put on a phone case to protect my phone.
+
+20-1.
+
 
 
 
