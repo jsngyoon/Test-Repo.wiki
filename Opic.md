@@ -771,32 +771,73 @@ I had pay some money to replace the screen.
 Ever since that accident, I make sure to be more careful not to drop my cell phone.
 Plus I put on a phone case to protect my phone.
 
-20-1.
+20-1. 부동산에 임대할 집 문의
+Hi, there. I'm calling to inquire about renting a house I live.
+I'm thinking of three-bedroom apartment.
+I'd like a place that is walking distance from the subway station.
+Also I want the place that is faily new.
+Plus, I want the place with plenty of parking space.
+Can you tell me what you have available?
+How much is the average rent for three-bedroom apartments around here?
+I wonder if you have any fully-furnished apartments.
+I would like to come in to look at some apartments you have.
 
+20-2. 창문이 깨짐. 관리 사무실에 도움 요청
+Hi, there. I'm a resident living on the second floor.
+I'm calling to ask for help.
+I accidently broke the window in the living room.
+I cleaned up all the glass but want to get a new window.
+Can you tell me what I can do?
+Do you fix the window at your office?
+If so, how much is it to get a new window?
+When do you think you could visit my apartment to fix the window?
+Ok. I'll see you then.
+Thank you.
 
+20-3. 본인 집에서 무언가 파손되었던 경험
+I was doing the dishes and broke a cup.
+I dropped it because it was slippery.
+The cup fell on the floor and broke into several pieces.
+I picked up the big pieces.
+And then I used vacuum to clean up the small pieces.
+I tried to be careful while I was doing that but I cut my finger.
+It was bleeding and it was a little sore.
+I had to stop bleeding and clean the cut.
+I also put the band-air on it.
+Ever since that incident, I try to be more careful while I'm doing the dishes.
 
+21-1. 친구에게 바닷가에 다자고 제안
+Hello, John, This is Jaeseung.
+I'm calling to ask if you want to go to the beach with me tomorrow.
+I know a great beach we could go to.
+The coast line is very scenic and the sunset is amazing.
+We could have some seefood for lunch or dinner too.
+Are you available around two or three tomorrow?
+By the way, did you check the weather forcast by any chance?
+I think we should check the weather forcast too.
+So what do you think?
+Take your time and let me know by tonight.
+I'll be waiting for your call.
+Bye.
 
+21-2. 날씨 때문에 바닷가 가는 계획 변경 제안
+Hello, John. This is Jaeseung.
+I got some bad news.
+I just heard that the weather will be pretty bad today.
+The weather forcast says that it's going to rain all day acroos the country.
+So what do you want to do?
+Should we go another time?
+Maybe we could go next weekend instead.
+Or we can go to watch a movie instead or we could just hang out indoors and have some beer.
+Can you tell me what you think?
+I'll be fine with what you decide.
+Please think about it and give me a call.
+Bye.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+21-3.
+I remember I ate too fast while having dinner at the beach a few years ago.
+I had a stomachache and I felt like throwing up.
+I went to the pharmacy to get some medicine.
+The pharamacist told me I had indigestion.
+I took some medicine and had to stay inside to get some rest.
+Looking back, it was one of the worst vacations in my life.
