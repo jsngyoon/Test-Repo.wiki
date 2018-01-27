@@ -81,3 +81,7 @@ writable = yes
     - sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jre1.8.0_72/bin/java 0  
     - sudo update-alternatives --set java /usr/lib/jvm/jre1.8.0_72/bin/java  
     - java -version  
+
+9. GRUB
+    1) sudo gedit /etc/default/grub
+    2) sudo update-grub
